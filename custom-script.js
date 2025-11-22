@@ -13,9 +13,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
    
     // 이미지 변경
-    const imageElement = document.getElementById("change-image");
-    const originalImageSrc = imageElement.src;
-    const newImageSrc = "./images/mountain.jpg";
+    // const imageElement = document.getElementById("change-image");
+    // const originalImageSrc = imageElement.src;
+    // const newImageSrc = "./images/mountain.jpg";
 
     imageElement.addEventListener("mouseover", function() {
         imageElement.src = newImageSrc;
